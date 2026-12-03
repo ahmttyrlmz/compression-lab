@@ -2,6 +2,8 @@
 
 A browser-based laboratory for lossless byte compression. It implements run-length encoding (RLE) and deterministic Huffman coding, packs encoded bits into bytes, and validates both decoders against the original input.
 
+**[Live demo](https://ahmttyrlmz.github.io/labs/compression/)** · Enter repeated text to compare RLE and Huffman sizes, then check that decoding restores the original input.
+
 ## Run locally
 
 ```sh
